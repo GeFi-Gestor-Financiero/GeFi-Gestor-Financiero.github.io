@@ -76,3 +76,22 @@ h3 { font-size: 21px; letter-spacing: -.035em; }
   .actions { align-items: flex-start; flex-direction: column; }
   h1 { font-size: clamp(40px, 12vw, 54px); }
 }
+
+.top-actions { display: flex; align-items: center; gap: 8px; }
+.theme-toggle {
+  width: 42px; height: 42px; border: 1px solid #657393; border-radius: 12px;
+  background: #ffffff0b; color: #f4f7ff; font-size: 22px; cursor: pointer;
+}
+.theme-toggle:hover { background: #ffffff20; }
+:is(a,button):focus-visible { outline: 3px solid #5291ff; outline-offset: 4px; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  color: #eff4ff;
+  background: #0b1325;
+  --muted: #adbedb;
+  --line: #33415b;
+}
+[data-theme="dark"] .eyebrow { color: #aac7ff; }
+[data-theme="dark"] :is(.feature-grid article,.gallery-grid figure,.closing-card) { background: #15223b; }
+[data-theme="dark"] .gallery { background: #101b31; }
+[data-theme="dark"] .skip { color: #15233c; }
