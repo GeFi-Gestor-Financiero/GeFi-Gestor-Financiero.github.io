@@ -8,14 +8,14 @@
   <script src="theme.js?v=1"></script>
   <title>GeFi · Finanzas personales</title>
   <link rel="icon" href="assets/logo-gefi.svg">
-  <link rel="stylesheet" href="presentation.css?v=2">
+  <link rel="stylesheet" href="presentation.css?v=3">
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="top" id="inicio">
     <div class="wrap top-inner">
       <a class="brand" href="#inicio"><img src="assets/logo-gefi.svg" width="34" height="34" alt="">GeFi</a>
-      <nav aria-label="Presentación"><a href="#funciones">Funciones</a><a href="#capturas">Capturas</a></nav>
+      <nav aria-label="Presentación"><a href="#funciones">Funciones</a><a href="#demo">Demo</a><a href="#preguntas">Preguntas</a></nav>
       <div class="top-actions">
       <button class="theme-toggle" type="button" aria-label="Activar modo oscuro" title="Activar modo oscuro" hidden><span aria-hidden="true">☾</span></button>
       <a class="button small" href="/Gestor-Financiero/">Abrir GeFi <span aria-hidden="true">↗</span></a>
@@ -27,16 +27,19 @@
       <div class="wrap">
         <div class="hero-copy">
           <p class="eyebrow">GESTOR DE FINANZAS PERSONALES</p>
-          <h1>Entendé adónde va<br class="desktop-break"> tu dinero.</h1>
+          <h1>Tus cuentas, gastos y préstamos en un solo lugar.</h1>
           <p class="lead">Registrá ingresos y gastos, consultá cuánto tenés en cada cuenta y seguí la evolución de tu patrimonio.</p>
           <div class="actions">
-            <a class="button" href="/Gestor-Financiero/">Empezar a usar GeFi <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="#capturas">Ver la aplicación <span aria-hidden="true">↓</span></a>
+            <a class="button" href="/Gestor-Financiero/">Abrir GeFi <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#demo">Ver cómo funciona <span aria-hidden="true">↓</span></a>
           </div>
         </div>
         <figure class="hero-image">
           <div class="window-bar"><span aria-hidden="true"></span> Resumen de GeFi</div>
-          <img src="assets/gefi-web-2026.png?v=demo-2026" width="1800" height="1125" fetchpriority="high" alt="Resumen de GeFi con gráfico de patrimonio, saldos por cuenta y gastos del mes">
+          <picture class="hero-preview">
+            <source media="(max-width: 600px)" srcset="assets/gefi-mobile-2026.png?v=demo-2026" width="538" height="1125">
+            <img src="assets/gefi-web-2026.png?v=demo-2026" width="1800" height="1125" fetchpriority="high" alt="Resumen de GeFi con gráfico de patrimonio, saldos por cuenta y gastos del mes">
+          </picture>
           <figcaption>Interfaz real · Montos de ejemplo</figcaption>
         </figure>
       </div>
@@ -64,6 +67,31 @@
       </div>
     </section>
 
+    <section class="demo" id="demo" aria-labelledby="demo-title">
+      <div class="wrap">
+        <p class="eyebrow">DEMO CON CAPTURAS REALES</p>
+        <h2 id="demo-title">Registrá un gasto y seguí su efecto</h2>
+        <p class="section-lead">Recorré los tres pasos de una compra de ejemplo de $14.700.</p>
+        <div class="accordion">
+          <details name="tour" open>
+            <summary>1. Registrá la compra</summary>
+            <p>En Nuevo movimiento, elegí Gasto. Indicá el importe, la categoría y la cuenta desde la que pagaste.</p>
+            <img loading="lazy" src="assets/demo-registrar.png" width="1600" height="1050" alt="Formulario de GeFi con un gasto de 14.700 pesos en la categoría Comidas">
+          </details>
+          <details name="tour">
+            <summary>2. Encontrala en Movimientos</summary>
+            <p>La compra aparece en el historial, donde podés corregir su categoría o editar el importe.</p>
+            <img loading="lazy" src="assets/demo-movimientos.png" width="1600" height="1050" alt="Historial de GeFi con la compra Cafetería por 14.700 pesos">
+          </details>
+          <details name="tour">
+            <summary>3. Consultá el saldo actualizado</summary>
+            <p>En el Resumen, el saldo de Mercado Pago baja de $342.200 a $327.500.</p>
+            <img loading="lazy" src="assets/demo-saldo.png" width="1600" height="1050" alt="Resumen de GeFi con el saldo de Mercado Pago actualizado a 327.500 pesos">
+          </details>
+        </div>
+      </div>
+    </section>
+
     <section class="gallery" id="capturas" aria-labelledby="gallery-title">
       <div class="wrap">
         <p class="eyebrow">CAPTURAS DE GEFI</p>
@@ -83,6 +111,16 @@
             <img loading="lazy" src="assets/gefi-demo-report.png?v=demo-2026" alt="Gráfico de gastos por categoría de GeFi en modo oscuro">
           </figure>
         </div>
+      </div>
+    </section>
+
+    <section class="wrap faq" id="preguntas" aria-labelledby="faq-title">
+      <h2 id="faq-title">Preguntas frecuentes</h2>
+      <div class="accordion">
+        <details><summary>¿Cómo entro desde el celular?</summary><p>Abrí GeFi desde el navegador de tu celular y tocá Abrir GeFi para iniciar sesión.</p></details>
+        <details><summary>¿Cómo veo mis datos en la PC y el celular?</summary><p>Iniciá sesión con la misma cuenta de GeFi en ambos dispositivos. Los cambios aparecen en ambos cuando se sincronizan con la nube.</p></details>
+        <details><summary>¿Puedo descargar mis movimientos?</summary><p>Sí. Dentro de GeFi, tocá tu foto de perfil y elegí Descargar una copia. GeFi te pedirá confirmar antes de descargar el archivo JSON.</p></details>
+        <details><summary>¿De quién son los saldos de las capturas?</summary><p>Las capturas usan una cuenta ficticia y montos de ejemplo para mostrar cómo funciona GeFi.</p></details>
       </div>
     </section>
 

@@ -95,3 +95,18 @@ h3 { font-size: 21px; letter-spacing: -.035em; }
 [data-theme="dark"] :is(.feature-grid article,.gallery-grid figure,.closing-card) { background: #15223b; }
 [data-theme="dark"] .gallery { background: #101b31; }
 [data-theme="dark"] .skip { color: #15233c; }
+
+.demo, .faq { padding-block: clamp(56px, 7vw, 90px); }
+.demo { background: #f0f4fd; }
+.accordion { display: grid; gap: 12px; margin-top: 26px; }
+.accordion details { background: #fff; border: 1px solid var(--line); border-radius: 15px; overflow: clip; }
+.accordion summary { cursor: pointer; font-weight: 750; padding: 16px 20px; }
+.accordion summary:focus-visible { outline: 2px solid #5291ff; outline-offset: -4px; }
+.accordion details[open] summary { border-bottom: 1px solid var(--line); }
+.accordion details p { color: var(--muted); padding: 14px 20px; }
+.accordion details img { width: 100%; border-top: 1px solid var(--line); }
+[data-theme="dark"] .demo { background: #101b31; }
+[data-theme="dark"] .accordion details { background: #15223b; }
+@media (max-width: 600px) {
+  .hero-image { width: min(100%, 430px); margin-inline: auto; }
+}
